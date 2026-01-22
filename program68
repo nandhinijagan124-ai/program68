@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+struct BusTicket {
+    int ticketNo;
+    char passengerName[50];
+    char source[30];
+    char destination[30];
+    float fare;
+};
+
+int main() {
+    struct BusTicket ticket;
+
+    // Input ticket details
+    printf("Enter Ticket Number: ");
+    scanf("%d", &ticket.ticketNo);
+
+    printf("Enter Passenger Name: ");
+    scanf(" %[^\n]", ticket.passengerName);
+
+    printf("Enter Source: ");
+    scanf(" %[^\n]", ticket.source);
+
+    printf("Enter Destination: ");
+    scanf(" %[^\n]", ticket.destination);
+
+    printf("Enter Fare: ");
+    scanf("%f", &ticket.fare);
+
+    //
